@@ -1,90 +1,420 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta name="google-site-verification" content="isZXAMux2wzu3RywCTmiHWLU1CH4oMsT0r9mmBP6YIo" />
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>INFINITYVERSE STUDIOS | Official Premiere & InfinityFrame 60 Portal</title>
-    <style>
-        :root { --bg-dark: #07090d; --bg-card: #111622; --accent-cyan: #00f2fe; --accent-blue: #4facfe; --accent-red: #ff3b30; --text-main: #ffffff; --text-muted: #a0aec0; }
-        * { box-sizing: border-box; }
-        body { margin: 0; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: var(--bg-dark); color: var(--text-main); text-align: center; line-height: 1.6; }
-        header { background: radial-gradient(circle at top, #1a243b 0%, var(--bg-dark) 80%); padding: 50px 20px 40px; border-bottom: 1px solid rgba(0, 242, 254, 0.3); }
-        .studio-badge { display: inline-block; border: 1px solid var(--accent-cyan); color: var(--accent-cyan); padding: 4px 14px; border-radius: 50px; font-size: 0.75em; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
-        h1 { margin: 0; font-size: 2.6em; letter-spacing: 3px; background: linear-gradient(90deg, #ffffff, var(--accent-cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        p.tagline { color: var(--text-muted); font-size: 1.05em; margin-top: 8px; }
-        .container { max-width: 900px; margin: 30px auto; padding: 0 20px; }
-        .card { background-color: var(--bg-card); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 16px; padding: 28px; margin-bottom: 30px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6); }
-        .badge { display: inline-block; padding: 5px 14px; border-radius: 20px; font-size: 0.8em; font-weight: bold; letter-spacing: 1px; margin-bottom: 12px; }
-        .badge-free { background-color: #10b981; color: #052e16; }
-        .badge-ticket { background-color: var(--accent-red); color: #ffffff; }
-        .badge-format { background: linear-gradient(90deg, var(--accent-blue), var(--accent-cyan)); color: #000000; }
-        .video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; margin: 20px 0; border: 1px solid rgba(0, 242, 254, 0.25); background: #000; }
-        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
-        .format-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-top: 20px; text-align: left; }
-        .format-box { background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(0, 242, 254, 0.2); border-radius: 12px; padding: 16px; }
-        .format-box h4 { margin: 0 0 6px 0; color: var(--accent-cyan); font-size: 1em; }
-        .format-box p { margin: 0; font-size: 0.88em; color: var(--text-muted); }
-        .btn { display: inline-block; margin: 10px 6px; padding: 15px 32px; font-size: 1.05em; font-weight: bold; text-decoration: none; border-radius: 10px; transition: transform 0.2s, box-shadow 0.2s; cursor: pointer; border: none; }
-        .btn:hover { transform: translateY(-2px); }
-        .btn-watch { background: linear-gradient(90deg, #10b981, #34d399); color: #052e16; }
-        .btn-soon { background: #1e293b; color: var(--accent-cyan); border: 1px solid rgba(0, 242, 254, 0.4); cursor: default; }
-        .btn-soon:hover { transform: none; }
-        .btn-yt { background-color: #ff0000; color: #ffffff; }
-        .pay-apps { margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.1); }
-        .pay-apps-title { font-size: 0.85em; color: var(--text-muted); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; }
-        .app-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-        .pill { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.15); padding: 6px 14px; border-radius: 8px; font-size: 0.85em; font-weight: 600; color: #e2e8f0; }
-        .roadmap-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; background: rgba(255, 255, 255, 0.03); border-radius: 8px; margin-bottom: 10px; text-align: left; }
-        .status-tag { font-size: 0.78em; padding: 4px 10px; border-radius: 12px; background: rgba(0, 242, 254, 0.15); color: var(--accent-cyan); font-weight: bold; }
-        footer { margin-top: 50px; padding: 30px 20px; border-top: 1px solid rgba(255, 255, 255, 0.08); color: var(--text-muted); font-size: 0.9em; }
-    </style>
-</head>
-<body>
-    <header>
-        <div class="studio-badge">Official Digital Cinema Portal</div>
-        <h1>INFINITYVERSE STUDIOS</h1>
-        <p class="tagline">Home of the Ultra Force Cinematic Universe • Streaming &amp; Premiere Tickets</p>
-    </header>
-    <div class="container">
-        <div class="card">
-            <span class="badge badge-format">NEW VIEWING STANDARD</span>
-            <h2>✨ INTRODUCING INFINITYFRAME 60™</h2>
-            <p style="color: var(--text-muted); max-width: 680px; margin: 0 auto;">Engineered for smartphones and modern TVs with zero black bars, ultra-fluid motion, and theater-grade headphone audio.</p>
-            <div class="format-grid">
-                <div class="format-box"><h4>📱 Edge-to-Edge Full Screen</h4><p>Expanded 16:9 / 18:9 framing fills your display.</p></div>
-                <div class="format-box"><h4>⚡ True 60fps Hyper-Motion</h4><p>Double standard cinema frame rate for crisp action.</p></div>
-                <div class="format-box"><h4>🎧 320kbps Master Audio</h4><p>Spatial stereo mix for optimal immersion.</p></div>
-            </div>
-        </div>
-        <div class="card">
-            <span class="badge badge-free">STREAMING FREE WORLDWIDE</span>
-            <h2>CAPTAIN X: THE RISE — Season 1, Chapter 1</h2>
-          <a href="https://youtube.com" target="_blank" style="display:block; background:linear-gradient(135deg, #0b132b, #1c2541); border:1px solid #00f2fe; border-radius:12px; padding:45px 20px; margin:20px 0; text-decoration:none;">
-    <div style="display:inline-block; background:#ff0000; color:#ffffff; padding:14px 30px; border-radius:50px; font-weight:bold; font-size:1.1em;">
-        ▶ PLAY EPISODE 1
-    </div>
-    <p style="color:#a0aec0; margin:12px 0 0 0; font-size:0.9em;">Watch Free on YouTube • Official Release</p>
-</a>
-        <div class="card">
-            <span class="badge badge-ticket">EARLY ACCESS PREMIERE • BOOKINGS OPEN MARCH 2027</span>
-            <h2>CAPTAIN X: THE RISE — Chapter 2: The Awakening</h2>
-            <p style="color: var(--text-muted);">Unlock the <strong>InfinityFrame 60™ Master Cut</strong>. Early Access Ticket: ₹29 (Open March 2027).</p>
-            <div class="btn btn-soon">🎟️ Ticket Bookings Open March 2027</div>
-            <div class="pay-apps">
-                <div class="pay-apps-title">Supported Payment Apps</div>
-                <div class="app-pills">
-                    <span class="pill">GPay</span><span class="pill">PhonePe</span><span class="pill">Paytm</span><span class="pill">BHIM UPI</span><span class="pill">Amazon Pay</span><span class="pill">Cred UPI</span><span class="pill">Razorpay</span>
-                </div>
-            </div>
-        </div>
-        <div class="card">
-            <h3 style="margin-top: 0; color: var(--accent-cyan);">🌌 INFINITYVERSE RELEASE SLATE</h3>
-            <div class="roadmap-item"><div><strong>Chapter 1: Pilot Episode</strong><br><small style="color: var(--text-muted);">Captain X: The Rise</small></div><span class="status-tag" style="color: #10b981; background: rgba(16,185,129,0.15);">STREAMING NOW</span></div>
-            <div class="roadmap-item"><div><strong>Chapter 2: The Awakening</strong><br><small style="color: var(--text-muted);">InfinityFrame 60™ • March 2027</small></div><span class="status-tag">IN PRODUCTION</span></div>
-            <div class="roadmap-item"><div><strong>Chapter 3: The Battle Starts</strong><br><small style="color: var(--text-muted);">Captain X: The Rise • Season 1</small></div><span class="status-tag">UPCOMING</span></div>
-        </div>
-    </div>
-    <footer><strong>INFINITYVERSE STUDIOS</strong> • Ultra Force Cinematic Universe<br><small>&copy; 2026 INFINITYVERSE STUDIOS. All Rights Reserved.</small></footer>
-</body>
-</html>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INFINITYVERSE STUDIOS | Official Ultra Force Cinematic Universe Portal</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #09090d;
+      --bg-card: #13131b;
+      --bg-card-hover: #1b1b26;
+      --accent-red: #e62429;
+      --accent-red-hover: #ff2e34;
+      --accent-gold: #f5b942;
+      --accent-cyan: #00d2ff;
+      --text-main: #ffffff;
+      --text-muted: #a1a1b5;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .brand-font {
+      font-family: 'Bebas Neue', sans-serif;
+      letter-spacing: 1.5px;
+    }
+
+    /* Marvel-style Diagonal Cut Utility */
+    .marvel-cut {
+      clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
+    }
+
+    .marvel-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--accent-red);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 13px 26px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+    }
+
+    .marvel-btn:hover {
+      background: var(--accent-red-hover);
+      transform: translateY(-2px);
+    }
+
+    .marvel-btn.secondary {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .marvel-btn.secondary:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    /* Navigation Bar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(9, 9, 13, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .logo-badge {
+      background: var(--accent-red);
+      color: #fff;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.55rem;
+      padding: 2px 10px;
+      letter-spacing: 2px;
+      line-height: 1.1;
+    }
+
+    .logo-sub {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.35rem;
+      color: #fff;
+      letter-spacing: 2px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 72px 20px 64px;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(230, 36, 41, 0.22), transparent 50%),
+        radial-gradient(circle at 15% 80%, rgba(0, 210, 255, 0.12), transparent 50%),
+        linear-gradient(180deg, #101018 0%, var(--bg-dark) 100%);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--accent-cyan);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem, 6vw, 4.6rem);
+      line-height: 0.98;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      max-width: 600px;
+      margin-bottom: 26px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* Featured Spotlight Card */
+    .spotlight-box {
+      background: var(--bg-card);
+      border: 1px solid rgba(230, 36, 41, 0.35);
+      padding: 26px;
+      position: relative;
+    }
+
+    .spotlight-tag {
+      background: var(--accent-red);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    .spotlight-box h3 {
+      font-size: 1.9rem;
+      margin-bottom: 8px;
+    }
+
+    .spotlight-box p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    /* Shared Section Wrapper */
+    section {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 20px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 32px;
+      border-left: 4px solid var(--accent-red);
+      padding-left: 16px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      line-height: 1;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    /* Filter Buttons */
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+
+    .filter-btn {
+      background: var(--bg-card);
+      color: var(--text-muted);
+      border: 1px solid var(--border-subtle);
+      padding: 8px 16px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--accent-red);
+      color: #fff;
+      border-color: var(--accent-red);
+    }
+
+    /* Phase 1 Slate Grid */
+    .slate-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 22px;
+    }
+
+    .slate-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .slate-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent-red);
+      background: var(--bg-card-hover);
+    }
+
+    .poster-banner {
+      height: 165px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      border-bottom: 2px solid var(--accent-red);
+    }
+
+    .poster-1 { background: linear-gradient(135deg, #1c2541, #e62429); }
+    .poster-2 { background: linear-gradient(135deg, #1b4332, #d4a373); }
+    .poster-3 { background: linear-gradient(135deg, #3a0ca3, #f72585); }
+    .poster-4 { background: linear-gradient(135deg, #10002b, #5a189a); }
+    .poster-5 { background: linear-gradient(135deg, #0b132b, #e62429); }
+    .poster-6 { background: linear-gradient(135deg, #2b0909, #f5b942); }
+
+    .card-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .format-pill {
+      background: rgba(0, 0, 0, 0.65);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .status-pill {
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .status-live { background: #16a34a; color: #fff; }
+    .status-prod { background: var(--accent-gold); color: #000; }
+    .status-upcoming { background: rgba(255, 255, 255, 0.16); color: #fff; }
+
+    .poster-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.2rem;
+      color: rgba(255, 255, 255, 0.25);
+      line-height: 1;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    .card-power {
+      color: var(--accent-cyan);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    .card-body h3 {
+      font-size: 1.55rem;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+
+    .card-body p {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-bottom: 16px;
+    }
+
+    .card-footer {
+      padding: 12px 20px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent-red);
+      text-transform: uppercase;
+    }
+
+    /* Characters & Lore Section */
+    .char-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .char-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      padding: 20px;
+      transition: 0.2s;
+    }
+
+    .char-card:hover {
+      border-color: var(--accent-cyan);
+    }
+
+    .char-role {
+      font-size: 0.72rem;
