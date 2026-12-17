@@ -44,7 +44,6 @@
       letter-spacing: 1.5px;
     }
 
-    /* Marvel-style Diagonal Cut Utility */
     .marvel-cut {
       clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
     }
@@ -82,13 +81,11 @@
       background: rgba(255, 255, 255, 0.16);
     }
 
-    /* Navigation Bar */
     header {
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(9, 9, 13, 0.92);
-      backdrop-filter: blur(12px);
+      background: rgba(9, 9, 13, 0.95);
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -148,9 +145,7 @@
       color: #fff;
     }
 
-    /* Hero Section */
     .hero {
-      position: relative;
       padding: 72px 20px 64px;
       background:
         radial-gradient(circle at 80% 20%, rgba(230, 36, 41, 0.22), transparent 50%),
@@ -197,12 +192,10 @@
       gap: 14px;
     }
 
-    /* Featured Spotlight Card */
     .spotlight-box {
       background: var(--bg-card);
       border: 1px solid rgba(230, 36, 41, 0.35);
       padding: 26px;
-      position: relative;
     }
 
     .spotlight-tag {
@@ -228,8 +221,7 @@
       margin-bottom: 18px;
     }
 
-    /* Shared Section Wrapper */
-    section {
+    .main-section {
       max-width: 1200px;
       margin: 0 auto;
       padding: 64px 20px;
@@ -256,7 +248,6 @@
       font-size: 0.92rem;
     }
 
-    /* Filter Buttons */
     .filter-bar {
       display: flex;
       gap: 10px;
@@ -284,7 +275,6 @@
       border-color: var(--accent-red);
     }
 
-    /* Phase 1 Slate Grid */
     .slate-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -314,7 +304,6 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      position: relative;
       border-bottom: 2px solid var(--accent-red);
     }
 
@@ -357,7 +346,7 @@
     .poster-num {
       font-family: 'Bebas Neue', sans-serif;
       font-size: 2.2rem;
-      color: rgba(255, 255, 255, 0.25);
+      color: rgba(255, 255, 255, 0.35);
       line-height: 1;
     }
 
@@ -398,7 +387,6 @@
       text-transform: uppercase;
     }
 
-    /* Characters & Lore Section */
     .char-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -418,3 +406,21 @@
 
     .char-role {
       font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--accent-gold);
+      margin-bottom: 4px;
+    }
+
+    .char-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 6px;
+    }
+
+    .char-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .if60-wrap {
